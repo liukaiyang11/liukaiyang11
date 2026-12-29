@@ -2,8 +2,8 @@
 
 My website: https://liukaiyang11.github.io/
 
-算法出身，做过产品，现在专注一件事：**用 AI 帮企业拿结果（获客 + 转化），把「AI 能力」变成「收入」。**  
-Ex-H3C Datacom KB Algorithm Engineer · Ex-Yakang Group AI Product Manager · AI Growth & AI Outbound Calling · Algorithm Engineer Mentor.
+算法出身（前新华三），做过 AI 产品（前亚康集团），现在以 **FDE 前线部署工程** 为底座，深耕**通讯与教育行业 AI 落地**，专注 **AI 增长、AI 外呼与 SEO/GEO 生成式引擎优化**，同时担任**算法工程师导师**——把「AI 能力」变成「收入」。  
+Ex-H3C Datacom KB Algorithm · Ex-Yakang Group AI PM · FDE (Telecom & Education) · AI Growth & Outbound Calling · SEO/GEO · Algorithm Engineer Mentor.
 
 ---
 
