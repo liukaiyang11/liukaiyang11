@@ -1,0 +1,25 @@
+### Hi there 👋 I'm Fengliu (风柳骑士)
+
+My website: https://liukaiyang11.github.io/
+
+算法出身，做过产品，现在专注一件事：**用 AI 帮企业拿结果（获客 + 转化），把「AI 能力」变成「收入」。**  
+Ex-H3C Datacom KB Algorithm Engineer · Ex-Yakang Group AI Product Manager · AI Growth & AI Outbound Calling · Algorithm Engineer Mentor.
+
+---
+
+#### 📫 How to reach me
+
+- **Email**: [yangkailiu9@gmail.com](mailto:yangkailiu9@gmail.com)
+- **Zhihu (知乎)**: [https://www.zhihu.com/people/pi-pi-kai-9-84](https://www.zhihu.com/people/pi-pi-kai-9-84)
+- **Xiaohongshu (小红书)**: [https://www.xiaohongshu.com/user/profile/619e09ae000000001000d96a](https://www.xiaohongshu.com/user/profile/619e09ae000000001000d96a)
+- **X (Twitter)**: [@KailiuY55548](https://x.com/KailiuY55548)
+
+---
+
+#### 🧭 Featured Works · 风柳系列
+
+| Project | What it is | Links | Stars |
+| :--- | :--- | :--- | :---: |
+| **[FDE_fengliu](https://github.com/liukaiyang11/FDE_fengliu)** | 风柳骑士 · FDE 企业级 AI 交付实战知识可视化专著（01–08）<br/>Enterprise AI delivery field guide with structured visual diagrams. | [Read Online](https://liukaiyang11.github.io/FDE_fengliu/) | ![Stars](https://img.shields.io/github/stars/liukaiyang11/FDE_fengliu?style=flat-square&color=D96C37&labelColor=172B3A) |
+| **[JEV_fengliu](https://github.com/liukaiyang11/JEV_fengliu)** | AI 决策模型深度研究（JEV Handbook）· 知识可视化手册<br/>Interactive technical handbook on AI decision models. | [Read Online](https://liukaiyang11.github.io/JEV_fengliu/) | ![Stars](https://img.shields.io/github/stars/liukaiyang11/JEV_fengliu?style=flat-square&color=D96C37&labelColor=172B3A) |
+| **[fengliu-chatgpt-exporter](https://github.com/liukaiyang11/fengliu-chatgpt-exporter)** | Chrome/Edge MV3 扩展：单轮 ChatGPT 对话零依赖本地导出为 Markdown + SVG/PNG + DIL ZIP<br/>Zero-dependency single-turn ChatGPT exporter extension. | [Product Site](https://liukaiyang11.github.io/fengliu-chatgpt-exporter-site/) | ![Stars](https://img.shields.io/github/stars/liukaiyang11/fengliu-chatgpt-exporter?style=flat-square&color=D96C37&labelColor=172B3A) |
